@@ -47,6 +47,8 @@
                 <ul class="text-xs text-indigo-900 list-disc list-inside space-y-1">
                     <li>Schrijf de <strong>volledige nieuwe formule</strong> op (inclusief het <span class="math-font font-bold">=</span>-teken).</li>
                     <li>Gebruik <strong class="text-sm">×</strong>, <strong class="text-sm">x</strong> of <strong class="text-sm">*</strong> voor vermenigvuldigen.</li>
+                    <li>🔄 <strong>Volledig flexibel:</strong> Je mag de volgorde rond het <span class="math-font font-bold">×</span>-teken (keer) én rond het <span class="math-font font-bold">+</span>-teken (plus) zelf bepalen (bijv. <code>kosten = 15 + aantal uren × 8</code> is ook helemaal goed!).</li>
+                    <li>✨ <strong>Spaties overbodig:</strong> Je mag spaties gebruiken, maar alles zonder spaties aan elkaar schrijven (zoals <code>aantaluren</code> of <code>uren×8</code>) mag nu ook!</li>
                     <li>⚠️ <strong>Let op:</strong> Zodra je een vraag controleert, wordt deze <strong>vergrendeld</strong>. Je kunt je antwoord daarna niet meer aanpassen!</li>
                 </ul>
             </div>
@@ -87,7 +89,7 @@
                     <button id="btn-check-1" onclick="checkIndividual(1)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-1" onclick="toggleHint(1)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-1" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin je antwoord met <code>kosten = ...</code> en zet de rest van de berekening erachter.</p>
+                <p id="hint-1" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>kosten = ...</code>. Je mag de vermenigvuldiging én de plus omdraaien (bijv. <code>15 + ...</code>).</p>
                 <div id="feedback-1" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -112,7 +114,7 @@
                     <button id="btn-check-2" onclick="checkIndividual(2)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-2" onclick="toggleHint(2)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-2" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Haal het woord <code>bedrag</code> naar voren en zet de vermenigvuldiging achter de is-gelijk.</p>
+                <p id="hint-2" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>bedrag = ...</code>. Je mag ook <code>12.50 × aantal personen</code> schrijven.</p>
                 <div id="feedback-2" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -137,7 +139,7 @@
                     <button id="btn-check-3" onclick="checkIndividual(3)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-3" onclick="toggleHint(3)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-3" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Zorg dat de hele rekenreeks <code>gewicht × 4 + 2</code> onveranderd achter het is-gelijk-teken komt te staan.</p>
+                <p id="hint-3" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>prijs = ...</code>. Je mag de vermenigvuldiging en de plus omdraaien (bijv. <code>2 + ...</code>).</p>
                 <div id="feedback-3" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -162,7 +164,7 @@
                     <button id="btn-check-4" onclick="checkIndividual(4)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-4" onclick="toggleHint(4)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-4" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>minuten = </code>.</p>
+                <p id="hint-4" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>minuten = ...</code>. Je mag ook <code>60 × tijd</code> invullen.</p>
                 <div id="feedback-4" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -187,7 +189,7 @@
                     <button id="btn-check-5" onclick="checkIndividual(5)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-5" onclick="toggleHint(5)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-5" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Wissel simpelweg het woord <code>cm</code> met de hele linkerkant.</p>
+                <p id="hint-5" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>cm = ...</code>. Je mag ook <code>100 × lengte</code> gebruiken.</p>
                 <div id="feedback-5" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -212,7 +214,7 @@
                     <button id="btn-check-6" onclick="checkIndividual(6)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-6" onclick="toggleHint(6)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-6" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> De ritprijs moet nu vooraan staan: <code>ritprijs = ...</code>.</p>
+                <p id="hint-6" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>ritprijs = ...</code>. Je mag de vermenigvuldiging en de plus omdraaien (bijv. <code>20 + ...</code>).</p>
                 <div id="feedback-6" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -237,7 +239,7 @@
                     <button id="btn-check-7" onclick="checkIndividual(7)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-7" onclick="toggleHint(7)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-7" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Zet <code>totaalbedrag</code> links en zet de berekening met de liters rechts.</p>
+                <p id="hint-7" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>totaalbedrag = ...</code>. Je mag ook <code>1.82 × liter</code> gebruiken.</p>
                 <div id="feedback-7" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -262,7 +264,7 @@
                     <button id="btn-check-8" onclick="checkIndividual(8)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-8" onclick="toggleHint(8)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-8" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Je nieuwe formule begint met <code>uren = </code>.</p>
+                <p id="hint-8" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>uren = ...</code>. Je mag ook <code>24 × dagen</code> gebruiken.</p>
                 <div id="feedback-8" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -287,7 +289,7 @@
                     <button id="btn-check-9" onclick="checkIndividual(9)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-9" onclick="toggleHint(9)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-9" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Zorg dat de factuur nu links staat, en de hele berekening aan de rechterkant.</p>
+                <p id="hint-9" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>factuur = ...</code>. Je mag ook <code>uren × 20 + basisbedrag</code> of <code>20 × uren + basisbedrag</code> schrijven.</p>
                 <div id="feedback-9" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -301,7 +303,7 @@
                     <span id="status-10" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
                 <div class="bg-slate-50 border-l-2 border-slate-300 p-3 rounded-r-lg mb-4 text-xs text-slate-600 italic">
-                    📍 In een spannend rekenspelletje vermenigvuldig je een geheim getal met 3 en trek je er daarna 4 van af om de uitkomst te krijgen:
+                    📍 In een spannend rekenspelletje vermenigvuldig je een geheim getal met 3 dat daarna 4 van af wordt getrokken om de uitkomst te krijgen:
                 </div>
                 <div class="bg-slate-50 rounded-xl p-4 mb-4 text-center border border-slate-100">
                     <span class="math-font text-xl text-slate-900">getal × 3 - 4 = uitkomst</span>
@@ -312,7 +314,7 @@
                     <button id="btn-check-10" onclick="checkIndividual(10)" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-3 rounded-xl font-medium text-sm transition shrink-0">Controleer & Vergrendel</button>
                     <button id="btn-tip-10" onclick="toggleHint(10)" class="text-slate-500 hover:text-slate-800 hover:bg-slate-50 px-3 py-3 rounded-xl border border-dashed border-slate-200 text-xs font-medium shrink-0">Tip?</button>
                 </div>
-                <p id="hint-10" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Zet de uitkomst links van de is-gelijk en schrijf de rekensom precies zo over als hij er stond.</p>
+                <p id="hint-10" class="hidden mt-3 text-xs text-amber-700 bg-amber-50 p-3 rounded-lg border border-amber-100">💡 <strong>Tip:</strong> Begin met <code>uitkomst = ...</code>. Je mag ook <code>3 × getal - 4</code> invullen (min omdraaien kan niet!).</p>
                 <div id="feedback-10" class="hidden mt-3 text-xs p-3 rounded-lg border"></div>
             </div>
 
@@ -362,34 +364,72 @@
 
     <!-- Logic Script -->
     <script>
-        // Pre-tokenized correct target answers
-        const targetAnswers = {
-            1: ["kosten", "=", "aantal", "uren", "×", "8", "+", "15"],
-            2: ["bedrag", "=", "aantal", "personen", "×", "12.50"],
-            3: ["prijs", "=", "gewicht", "×", "4", "+", "2"],
-            4: ["minuten", "=", "tijd", "×", "60"],
-            5: ["cm", "=", "lengte", "×", "100"],
-            6: ["ritprijs", "=", "aantal", "km", "×", "0.15", "+", "20"],
-            7: ["totaalbedrag", "=", "liter", "×", "1.82"],
-            8: ["uren", "=", "dagen", "×", "24"],
-            9: ["factuur", "=", "basisbedrag", "+", "uren", "×", "20"],
-            10: ["uitkomst", "=", "getal", "×", "3", "-", "4"]
+        // Intelligent structure parser allowing both addition and multiplication commutativity!
+        const targetPatterns = {
+            1: [
+                ["kosten", "=", "aantal", "uren", "×", "8", "+", "15"],
+                ["kosten", "=", "8", "×", "aantal", "uren", "+", "15"],
+                ["kosten", "=", "15", "+", "aantal", "uren", "×", "8"],
+                ["kosten", "=", "15", "+", "8", "×", "aantal", "uren"]
+            ],
+            2: [
+                ["bedrag", "=", "aantal", "personen", "×", "12.50"],
+                ["bedrag", "=", "12.50", "×", "aantal", "personen"]
+            ],
+            3: [
+                ["prijs", "=", "gewicht", "×", "4", "+", "2"],
+                ["prijs", "=", "4", "×", "gewicht", "+", "2"],
+                ["prijs", "=", "2", "+", "gewicht", "×", "4"],
+                ["prijs", "=", "2", "+", "4", "×", "gewicht"]
+            ],
+            4: [
+                ["minuten", "=", "tijd", "×", "60"],
+                ["minuten", "=", "60", "×", "tijd"]
+            ],
+            5: [
+                ["cm", "=", "lengte", "×", "100"],
+                ["cm", "=", "100", "×", "lengte"]
+            ],
+            6: [
+                ["ritprijs", "=", "aantal", "km", "×", "0.15", "+", "20"],
+                ["ritprijs", "=", "0.15", "×", "aantal", "km", "+", "20"],
+                ["ritprijs", "=", "20", "+", "aantal", "km", "×", "0.15"],
+                ["ritprijs", "=", "20", "+", "0.15", "×", "aantal", "km"]
+            ],
+            7: [
+                ["totaalbedrag", "=", "liter", "×", "1.82"],
+                ["totaalbedrag", "=", "1.82", "×", "liter"]
+            ],
+            8: [
+                ["uren", "=", "dagen", "×", "24"],
+                ["uren", "=", "24", "×", "dagen"]
+            ],
+            9: [
+                ["factuur", "=", "basisbedrag", "+", "uren", "×", "20"],
+                ["factuur", "=", "basisbedrag", "+", "20", "×", "uren"],
+                ["factuur", "=", "uren", "×", "20", "+", "basisbedrag"],
+                ["factuur", "=", "20", "×", "uren", "+", "basisbedrag"]
+            ],
+            10: [
+                ["uitkomst", "=", "getal", "×", "3", "-", "4"],
+                ["uitkomst", "=", "3", "×", "getal", "-", "4"]
+            ]
         };
 
-        const originalFormulasHTML = {
-            1: "kosten = aantal uren × 8 + 15",
-            2: "bedrag = aantal personen × 12.50",
-            3: "prijs = gewicht × 4 + 2",
-            4: "minuten = tijd × 60",
-            5: "cm = lengte × 100",
-            6: "ritprijs = aantal km × 0.15 + 20",
-            7: "totaalbedrag = liter × 1.82",
-            8: "uren = dagen × 24",
-            9: "factuur = basisbedrag + uren × 20",
-            10: "uitkomst = getal × 3 - 4"
+        const correctOptionsHelp = {
+            1: ["kosten = aantal uren × 8 + 15", "kosten = 15 + aantal uren × 8", "kosten = 8 × aantal uren + 15", "kosten = 15 + 8 × aantal uren"],
+            2: ["bedrag = aantal personen × 12.50", "bedrag = 12.50 × aantal personen"],
+            3: ["prijs = gewicht × 4 + 2", "prijs = 2 + gewicht × 4", "prijs = 4 × gewicht + 2", "prijs = 2 + 4 × gewicht"],
+            4: ["minuten = tijd × 60", "minuten = 60 × tijd"],
+            5: ["cm = lengte × 100", "cm = 100 × lengte"],
+            6: ["ritprijs = aantal km × 0.15 + 20", "ritprijs = 20 + aantal km × 0.15", "ritprijs = 0.15 × aantal km + 20", "ritprijs = 20 + 0.15 × aantal km"],
+            7: ["totaalbedrag = liter × 1.82", "totaalbedrag = 1.82 × liter"],
+            8: ["uren = dagen × 24", "uren = 24 × dagen"],
+            9: ["factuur = basisbedrag + uren × 20", "factuur = uren × 20 + basisbedrag", "factuur = basisbedrag + 20 × uren", "factuur = 20 × uren + basisbedrag"],
+            10: ["uitkomst = getal × 3 - 4", "uitkomst = 3 × getal - 4"]
         };
 
-        const locked = {}; // Stores whether a question is locked: { 1: true, 2: false, ... }
+        const locked = {}; // Stores whether a question is locked
         const userResults = {}; // Stores evaluation results per question
 
         // Levenshtein Distance Calculator to analyze spelling mistakes
@@ -401,9 +441,9 @@
             for (let i = 1; i <= a.length; i++) {
                 for (let j = 1; j <= b.length; j++) {
                     matrix[i][j] = Math.min(
-                        matrix[i - 1][j] + 1, // Deletion
-                        matrix[i][j - 1] + 1, // Insertion
-                        matrix[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1) // Substitution
+                        matrix[i - 1][j] + 1, 
+                        matrix[i][j - 1] + 1, 
+                        matrix[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1) 
                     );
                 }
             }
@@ -415,14 +455,22 @@
             let s = str.toLowerCase().trim();
             s = s.replace(/,/g, '.'); // Convert Dutch commas to decimal dots
             s = s.replace(/&times;/g, '×').replace(/\*/g, '×');
-            s = s.replace(/\bx\b/g, '×').replace(/ x /g, '×');
+            
+            // Replace letter 'x' with '×' when acting as operator (adjacent to numbers or standalone)
+            s = s.replace(/(\d)x/g, '$1×');
+            s = s.replace(/x(\d)/g, '×$1');
+            s = s.replace(/\bx\b/g, '×');
+            s = s.replace(/ x /g, '×');
             return s;
         }
 
-        // Advanced Tokenizer to isolate operators, numbers and variables
+        // Advanced Tokenizer to isolate operators, numbers and variables, with support for spaceless "aantal" inputs
         function tokenize(str) {
-            const clean = cleanString(str);
-            // Matches: letters (words), decimals/numbers, or operators (=, +, -, ×)
+            let clean = cleanString(str);
+            
+            // If "aantal" is directly attached to another word (spacial tolerance), insert a space
+            clean = clean.replace(/\baantal([a-z]+)/g, 'aantal $1');
+            
             const regex = /[a-z]+|[0-9]+(?:\.[0-9]+)?|[=+\-×]/g;
             return clean.match(regex) || [];
         }
@@ -435,11 +483,8 @@
             return false;
         }
 
-        // Intelligently verifies input: separates math structure from text spelling
-        function verifyAnswer(userInput, id) {
-            const userTokens = tokenize(userInput);
-            const target = targetAnswers[id];
-
+        // Intelligently verifies input against a single pattern
+        function verifySinglePattern(userTokens, target) {
             if (userTokens.length !== target.length) {
                 return { isCorrect: false, hasSpellingErrors: false, spellingErrors: [] };
             }
@@ -454,19 +499,23 @@
                 const isOperatorOrNum = /[=+\-×]/.test(targetTok) || !isNaN(targetTok);
 
                 if (isOperatorOrNum) {
-                    if (!compareNumericTokens(userTok, targetTok)) {
+                    if (!userTok || !compareNumericTokens(userTok, targetTok)) {
                         isCorrect = false;
                         break;
                     }
                 } else {
+                    if (!userTok) {
+                        isCorrect = false;
+                        break;
+                    }
                     // It is a text variable
                     const dist = getLevenshteinDistance(userTok, targetTok);
                     let maxAllowed = 0;
                     
-                    if (targetTok.length >= 8) maxAllowed = 3;      // e.g. ritprijs, totaalbedrag, personen
-                    else if (targetTok.length >= 5) maxAllowed = 2; // e.g. kosten, bedrag, gewicht, lengte
-                    else if (targetTok.length >= 3) maxAllowed = 1; // e.g. uren, tijd, liter, dagen
-                    else maxAllowed = 0;                            // cm, km (no errors allowed for symbols)
+                    if (targetTok.length >= 8) maxAllowed = 3;      
+                    else if (targetTok.length >= 5) maxAllowed = 2; 
+                    else if (targetTok.length >= 3) maxAllowed = 1; 
+                    else maxAllowed = 0;                            
 
                     if (dist === 0) {
                         // Perfect match
@@ -485,6 +534,30 @@
                 hasSpellingErrors: spellingErrors.length > 0,
                 spellingErrors: spellingErrors
             };
+        }
+
+        // Wrapper checking against all mathematically equivalent valid formats
+        function verifyAnswer(userInput, id) {
+            const userTokens = tokenize(userInput);
+            const patterns = targetPatterns[id];
+
+            let bestResult = null;
+
+            for (const pattern of patterns) {
+                const result = verifySinglePattern(userTokens, pattern);
+                if (result.isCorrect) {
+                    // Check if this pattern matches better (e.g., has fewer spelling mistakes)
+                    if (!bestResult || result.spellingErrors.length < bestResult.spellingErrors.length) {
+                        bestResult = result;
+                    }
+                }
+            }
+
+            if (bestResult) {
+                return bestResult;
+            } else {
+                return { isCorrect: false, hasSpellingErrors: false, spellingErrors: [] };
+            }
         }
 
         // Keep track of answered/locked items to draw progress
@@ -510,7 +583,6 @@
             locked[id] = true;
             document.getElementById(`input-${id}`).disabled = true;
             document.getElementById(`input-${id}`).classList.add('bg-slate-100', 'text-slate-500', 'cursor-not-allowed');
-            document.getElementById(`btn-check-1`).blur();
             
             // Disable buttons
             const checkBtn = document.getElementById(`btn-check-${id}`);
@@ -571,7 +643,7 @@
                 statusBadge.className = "text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800";
                 card.classList.add('border-emerald-300', 'bg-emerald-50/10');
                 feedback.innerHTML = "🎉 <strong>Perfect!</strong> Je hebt de formule foutloos omgedraaid.";
-                feedback.classList.add('bg-emerald-50', 'text-emerald-800', 'border-emerald-200', 'hidden'); // keep simple clean view unless requested
+                feedback.classList.add('bg-emerald-50', 'text-emerald-800', 'border-emerald-200', 'hidden'); 
             } 
             else if (result.isCorrect && result.hasSpellingErrors) {
                 // Correct, but with spelling errors (approved, we do not penalize spelling!)
@@ -589,7 +661,9 @@
                 statusBadge.innerText = "Niet juist ✕";
                 statusBadge.className = "text-xs font-bold px-2.5 py-1 rounded-full bg-rose-100 text-rose-800";
                 card.classList.add('border-rose-300', 'bg-rose-50/10');
-                feedback.innerHTML = `✕ <strong>Helaas niet juist.</strong> De formule moet exact andersom staan:<br><code class="font-bold text-sm text-rose-950">${originalFormulasHTML[id]}</code>`;
+                
+                let optionsText = correctOptionsHelp[id].map(opt => `<code class="font-bold">${opt}</code>`).join(" <span class='text-rose-400'>of</span> ");
+                feedback.innerHTML = `✕ <strong>Helaas niet juist.</strong> Correcte manieren om de formule op te schrijven zijn:<br><div class="bg-rose-100/40 p-3 rounded-xl mt-2 space-y-1 text-rose-950 text-sm border border-rose-200/50">${optionsText}</div>`;
                 feedback.classList.add('bg-rose-50', 'text-rose-800', 'border-rose-200');
                 feedback.classList.remove('hidden');
             }
@@ -648,7 +722,7 @@
                 }
             }
 
-            const totalCorrect = perfectCount + spellingCount; // Typfouten tellen mee als goed!
+            const totalCorrect = perfectCount + spellingCount; 
             
             // Dutch formula: Grade = 1.0 + (TotalCorrect / 10) * 9.0
             const grade = 1.0 + (totalCorrect * 0.9);
