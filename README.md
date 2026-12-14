@@ -71,9 +71,10 @@
             <!-- Vraag 1 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-1">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-1">1</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Klusjesman</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-1" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -96,9 +97,10 @@
             <!-- Vraag 2 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-2">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-2">2</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Bioscoop</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-2" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -121,9 +123,10 @@
             <!-- Vraag 3 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-3">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-3">3</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Fruitwinkel</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-3" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -146,9 +149,10 @@
             <!-- Vraag 4 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-4">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-4">4</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Tijd Omrekenen</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-4" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -171,9 +175,10 @@
             <!-- Vraag 5 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-5">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-5">5</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Planken Meten</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-5" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -196,9 +201,10 @@
             <!-- Vraag 6 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-6">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-6">6</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Autoverhuur</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-6" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -221,9 +227,10 @@
             <!-- Vraag 7 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-7">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-7">7</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Tanken</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-7" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -246,9 +253,10 @@
             <!-- Vraag 8 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-8">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-8">8</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Vakantieuren</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-8" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -271,9 +279,10 @@
             <!-- Vraag 9 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-9">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-9">9</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Bijles</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-9" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
@@ -296,9 +305,10 @@
             <!-- Vraag 10 -->
             <div class="bg-white rounded-2xl p-6 custom-shadow border border-slate-200/80 transition-all duration-200" id="card-10">
                 <div class="flex items-center justify-between mb-3">
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-3 flex-wrap">
                         <span class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-700 font-bold text-sm" id="badge-10">10</span>
                         <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Rekenraadsel</span>
+                        <span class="eindterm" title="Eindterm uit de syllabus centraal examen" style="display:inline-block;font-size:12px;font-weight:700;color:#5E0696;background:#DDFBFF;border-radius:12px;padding:3px 10px;margin:4px 0">WI/K/4.4 · gelijkwaardige formules: een woordformule anders schrijven · kerndoel 12</span>
                     </div>
                     <span id="status-10" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
                 </div>
